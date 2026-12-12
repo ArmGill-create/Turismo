@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Turismo en México</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Turismo en México</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="destinos.html">Destinos</a>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+<main>
+  <h2>Contacto</h2>
+  <p>Completa el siguiente formulario de ejemplo.</p>
+  <form onsubmit="enviarFormulario(event)">
+    <label for="nombre">Nombre:</label>
+    <input id="nombre" type="text" required>
+    <label for="correo">Correo:</label>
+    <input id="correo" type="email" required>
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" required></textarea>
+    <button type="submit">Enviar</button>
+    <p id="respuesta"></p>
+  </form>
+</main>
+<footer><p>Proyecto escolar | Turismo en México</p></footer>
+</body>
+</html>
